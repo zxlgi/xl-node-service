@@ -3,7 +3,7 @@ const http = require('http');
 const net = require('net');
 const crypto = require('crypto');
 
-const UUID = process.env.UUID || 'efe71bfb-72b7-4311-aba7-fb4d1c88db67';
+const UUID = process.env.UUID;
 const WS_PATH = process.env.WS_PATH || '/xl-node';
 const PORT = process.env.PORT || process.env.SERVER_PORT || 3000;
 const uuidBytes = Buffer.from(UUID.replace(/-/g, ''), 'hex');
